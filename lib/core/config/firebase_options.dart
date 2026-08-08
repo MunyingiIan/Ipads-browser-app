@@ -64,6 +64,6 @@ class DefaultFirebaseOptions {
     projectId: 'web-browser-89915',
     storageBucket: 'web-browser-89915.appspot.com',
     iosClientId: '830691541227-14nisb6342er2anpgpg61es0cgvmm3jo.apps.googleusercontent.com',
-    iosBundleId: 'com.example.flutterBoilerplateProject',
+    iosBundleId: 'com.ellixar.browser',
   );
 }

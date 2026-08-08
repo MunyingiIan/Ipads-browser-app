@@ -9,7 +9,7 @@
       "client_info": {
         "mobilesdk_app_id": "1:830691541227:android:92a85fe9ea75961cb1beae",
         "android_client_info": {
-          "package_name": "com.dev.browser_app"
+          "package_name": "com.ellixar.browser"
         }
       },
       "oauth_client": [
@@ -34,7 +34,7 @@
               "client_id": "830691541227-14nisb6342er2anpgpg61es0cgvmm3jo.apps.googleusercontent.com",
               "client_type": 2,
               "ios_info": {
-                "bundle_id": "com.example.flutterBoilerplateProject"
+                "bundle_id": "com.ellixar.browser"
               }
             }
           ]

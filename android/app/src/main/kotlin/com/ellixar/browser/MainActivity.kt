@@ -1,4 +1,4 @@
-package com.example.browser_app
+package com.ellixar.browser
 
 import io.flutter.embedding.android.FlutterActivity
 

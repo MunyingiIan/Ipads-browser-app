@@ -48,7 +48,9 @@ class JhImageUtils {
       return AssetImage(getImgPath(placeholder));
     }
     return CachedNetworkImageProvider(imageUrl,
-        errorListener: () => print('图片加载失败！'));
+        errorListener: (Object error) {
+          print('图片加载失败！Error: $error');
+        });
   }
 }
 

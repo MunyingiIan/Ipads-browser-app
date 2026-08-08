@@ -150,7 +150,7 @@ class _ErrorTracker {
       await SentryFlutter.init(
         (options) {
           options.environment = sentryEnvironment;
-          options.dsn = sentryDSN;
+          // options.dsn = sentryDSN;
           options.tracesSampleRate = 0.1;
           options.sendDefaultPii = true;
           if (!kDebugMode) {

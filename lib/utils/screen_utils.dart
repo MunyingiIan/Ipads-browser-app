@@ -3,9 +3,8 @@ import 'package:flutter/services.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 class ScreenUtils {
-  static Future<void> init(BuildContext context) async {
-    // If the design draft is designed according to the size of iPhone6(iPhone6 750*1334)
-    await ScreenUtil.init(context, designSize: const Size(750, 1334));
+  static void init(BuildContext context) {
+    ScreenUtil.init(context, designSize: const Size(750, 1334));
   }
 
   static double setWidth(double width) {

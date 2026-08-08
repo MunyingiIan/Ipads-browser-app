@@ -28,7 +28,10 @@ Future<void> _init() async {
     await Permission.storage.request();
     await Permission.microphone.request();
     await downloader.init();
-    await FlutterDisplayMode.setHighRefreshRate();
+    // Platform-specific check for display mode setting
+    if (Platform.isAndroid) {
+      await FlutterDisplayMode.setHighRefreshRate(); // Only for Android
+    }
     await setPreferredOrientations();
     runApp(const AppWrapper());
   }, errorTracker.captureError);
